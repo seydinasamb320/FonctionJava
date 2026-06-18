@@ -23,6 +23,7 @@ public class Etudiant {
 
             switch (choix) {
                 case 1:
+                System.out.println("==========L'ajout des Etudiants==========");
                     System.out.print("Nom: ");
                     noms[i] = sc.nextLine();
 
@@ -37,15 +38,19 @@ public class Etudiant {
                     sc.nextLine();
 
                     i++;
+
+                    System.out.println("Etudaint ajouter avec succe !");
                     break;
 
                 case 2:
+                    System.out.println("==========La liste des Etudiants==========");
                     for (int j = 0; j < i; j++) {
+                        System.out.println("------------------------");
                         System.out.println("Nom: " + noms[j]);
                         System.out.println("Prenom: " + prenoms[j]);
                         System.out.println("Age: " + ages[j]);
                         System.out.println("Note: " + notes[j]);
-                        System.out.println("");
+                        System.out.println("------------------------");
                     }
                     break;
 
